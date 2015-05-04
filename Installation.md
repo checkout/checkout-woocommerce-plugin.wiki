@@ -14,7 +14,7 @@ It’s easy to install and use Checkout.com module. Download or clone the extens
 3. Go to your WordPress administration on http://yoururl/wp-admin, and log in.
 
 4. In your WordPress admin, navigate to Plugins and install the Checkout.com Payment Gateway (GW 3.0)
- (please see image2 )
+ (please see image1 )
 
 5. Choose WooCommerce in the left menu, and press Settings (see image2). Click on **Checkout ** tab and then navigate to Payment Gateways (please see image3 )
 

@@ -25,6 +25,6 @@ The Checkout.com module is installed. Now make a test payment to see if it work.
 
 ***
 
-![image1] (https://www.diigo.com/file/image/rredoprzcppceaooqzbqqrqdap/image1.jpg) 
-![image2](https://www.diigo.com/file/image/rredoprzcppceaqqpzbqqrqdbb/Image+2.jpg)
-![Image 3](https://www.diigo.com/file/image/rredoprzcppcebddozbqqrqdep/Checkout+Payment+Gateway.jpg)
+![image1] (https://www.diigo.com/file/image/rredoprzcppceaooqzbqqrqdap/image1.jpg) image1
+![image2](https://www.diigo.com/file/image/rredoprzcppceaqqpzbqqrqdbb/Image+2.jpg) image2
+![Image 3](https://www.diigo.com/file/image/rredoprzcppcebddozbqqrqdep/Checkout+Payment+Gateway.jpg) image3

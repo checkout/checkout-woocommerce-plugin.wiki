@@ -4,7 +4,7 @@ Checkout.com has made, accept payment on your online store easy by developing a 
 
 WooCommerce is a free shop plugin for WordPress. You need to install WooCommerce before installing the Checkout.com module. 
 
-It’s easy to install and use Checkout.com module. Download or clone the extension from  [Github](https://github.com/CKOTech/checkout-woocommerce-plugin), and follow 10 simple steps to accept card payments in your online shop.
+It’s easy to install and use Checkout.com module. Clone the extension from  [Github](https://github.com/CKOTech/checkout-woocommerce-plugin), and follow 10 simple steps to accept card payments in your online shop.
 
 
 1. Download the Checkout.com module, and unzip the file. 

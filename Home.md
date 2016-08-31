@@ -13,3 +13,12 @@ Checkout.com connects your website or application to all major credit cards as w
    3. Checkout.com offers very attractive [Pricing](https://www.checkout.com/pricing/)
    4. Accept multiple currencies
    5. [Woocommerce Easy installation](https://github.com/CKOTech/checkout-woocommerce-plugin/wiki/Installation)
+
+***
+## Webhook
+
+Url: example.com/ae/chargepayment/api/webhook/
+
+## Redirect Url
+
+Url: example.com/ae/chargepayment/api/callback/

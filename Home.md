@@ -17,7 +17,7 @@ Checkout.com connects your website or application to all major credit cards as w
 ***
 ## Webhook
 
-Url - Non PCI: example.com/wp-content/plugins/woocommerce-checkout-non-pci-gateway/controllers/api/webhook.php
+Url - Non PCI : example.com/wp-content/plugins/woocommerce-checkout-non-pci-gateway/controllers/api/webhook.php
 
 Url - PCI : example.com/wp-content/plugins/woocommerce-checkout-pci-gateway/controllers/api/webhook.php
 

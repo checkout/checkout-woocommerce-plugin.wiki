@@ -21,4 +21,15 @@ Enter the required information you received from Checkout.com ,the field “Secr
 After Checkout.com GW3 module has been set up to use, in payment information page, customers will now be able to choose Checkout.com as a valid payment method.
 
 
+## Updating the plugin on your WordPress website
+When updating any of the non-PCI or PCI versions of the plugin, make sure to:
 
+1. Deactivate the current version of the plugin from the WordPress admin panel.
+
+2. Remove the corresponding directory and its content from [wordpress directory]\wp-content\plugins\
+
+3. Upload the new version of the plugin to [wordpress directory]\wp-content\plugins\
+
+4. Activate the new version of the plugin from the WordPress admin panel.
+
+Existing configuration details will not be lost.

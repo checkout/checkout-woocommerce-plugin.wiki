@@ -16,7 +16,9 @@ It’s easy to install and use Checkout.com module. Clone the extension from  [G
 4. Choose WooCommerce in the left menu, and press Settings. Click on **Checkout ** tab and then navigate to Payment Gateways.
 
 5. In the Payment Gateways section, press setting on 'Credit Card Non PCI (Checkout.com)' or 'Credit Card (Checkout.com)' for PCI merchant.
-Enter the required information you received from Checkout.com ,the field “Secret Key” and “Public Key  . Press ‘Save changes’ at the bottom of the page. 
+Enter the required information you received from Checkout.com ,the field “Secret Key” and “Public Key  . Press ‘Save changes’ at the bottom of the page.
+
+6. Configure the redirection and the webhook URLs from your checkout hub account. Please refer to the wiki tab for the list of urls to configure.  
 
 After Checkout.com GW3 module has been set up to use, in payment information page, customers will now be able to choose Checkout.com as a valid payment method.
 

@@ -15,14 +15,15 @@ Checkout.com connects your website or application to all major credit cards as w
    5. [Woocommerce Easy installation](https://github.com/CKOTech/checkout-woocommerce-plugin/wiki/Installation)
 
 ***
+
+Fro plugin version lower than 3.X pleasee see the Webhook and Redirection URLs format [here](https://github.com/checkout/checkout-woocommerce-plugin/wiki/URLs--2.x)
+
 ## Webhook
 
-Url - Non PCI : example.com/wp-content/plugins/woocommerce-checkout-non-pci-gateway/controllers/api/webhook.php
-
-Url - PCI : example.com/wp-content/plugins/woocommerce-checkout-pci-gateway/controllers/api/webhook.php
+Url - Non PCI : example.com/?wc-api=WC_Checkout_Non_Pci_Webhook <br>
+Url - PCI : example.com/?wc-api=WC_Checkout_Pci_Webhook
 
 ## Redirect Url
 
-Url - Non PCI : example.com/wp-content/plugins/woocommerce-checkout-non-pci-gateway/controllers/api/3dsecure.php
-
-Url - PCI : example.com/wp-content/plugins/woocommerce-checkout-pci-gateway/controllers/api/3dsecure.php
+Url - Non PCI : example.com/?wc-api=WC_Checkout_Non_Pci_Callback <br>
+Url - PCI : example.com/?wc-api=WC_Checkout_Pci_Callback

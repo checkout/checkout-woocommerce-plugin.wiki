@@ -1,5 +1,3 @@
-# FAQ
-
 ### 1. What fees are associated with the gateway?
 Checkout.com uses Interchange++ which offers more transparency than other pricing models. With Checkout.com there are no minimums, no contracts required and pricing is based on your transaction volume and history.
 

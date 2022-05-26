@@ -1,4 +1,4 @@
-# Install in WooCommerce
+## Install in WooCommerce
 
 Checkout.com has made, accept payment on your online store easy by developing a free payment module for WooCommerce
 

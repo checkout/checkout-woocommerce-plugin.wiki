@@ -12,5 +12,5 @@ Checkout.com connects your website or application to all major credit cards as w
    2. Accept online payments through several [Local Payments](https://www.checkout.com/#local-payments)
    3. Checkout.com offers very attractive [Pricing](https://www.checkout.com/pricing/)
    4. Accept multiple currencies
-   5. [WooCommerce Easy installation](https://github.com/CKOTech/checkout-woocommerce-plugin/wiki/Installation)
+   5. [Easy installation](https://github.com/CKOTech/checkout-woocommerce-plugin/wiki/Installation)
 
